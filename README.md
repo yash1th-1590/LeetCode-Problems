@@ -156,6 +156,7 @@ gcc problem_name.c -o problem_name
 | [1260-shift-2d-grid](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1260-shift-2d-grid/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1331-rank-transform-of-an-array/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1390-four-divisors](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1390-four-divisors/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
@@ -205,6 +206,7 @@ gcc problem_name.c -o problem_name
 | [1096-brace-expansion-ii](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1189-maximum-number-of-balloons](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1331-rank-transform-of-an-array/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
@@ -605,4 +607,8 @@ gcc problem_name.c -o problem_name
 | [1021-remove-outermost-parentheses](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/yash1th-1590/LeetCode-Problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 <!---LeetCode Topics End-->
